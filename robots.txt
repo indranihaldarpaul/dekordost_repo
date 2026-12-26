@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://dekordost.netlify.app/sitemap.xml
